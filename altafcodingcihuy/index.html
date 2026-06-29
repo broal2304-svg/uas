@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eksplorasi Gunung Indonesia</title>
+    <!-- Menghubungkan ke file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>Adventure</h2>
+    </header>
+
+    <!-- ================= HALAMAN UTAMA ================= -->
+    <div id="home" class="page active">
+        <h1>Jurney</h1>
+        <p>Regist untuk melihat perjalanan kita</p>
+        <button class="btn" onclick="navigateTo('register')">Masuk</button>
+    </div>
+
+    <!-- ================= HALAMAN REGISTRASI ================= -->
+    <div id="register" class="page">
+        <div class="form-container">
+            <h2 style="margin-bottom: 1.5rem; text-align: center;">Regist</h2>
+            <form id="regForm" onsubmit="handleRegister(event)">
+                <div class="form-group">
+                    <label for="username">Nama Pengguna</label>
+                    <input type="text" id="username" required placeholder="Masukkan nama Anda">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="contoh@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="password">Kata Sandi</label>
+                    <input type="password" id="password" required placeholder="Minimal 6 karakter">
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Masuk</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ================= HALAMAN ISI (INFORMASI GUNUNG) ================= -->
+    <div id="content" class="page">
+        <h2 class="gallery-title">3 Wisata Yang Pernah Dikunjungi</h2>
+        <div class="grid-gunung">
+            
+            <!-- Gunung 1 -->
+            <div class="card-gunung">
+                <img src="gunung selamet.jpg" alt="Gunung Selamet">
+                <div class="card-info">
+                    <h3>Gunung Selamet</h3>
+                    <p>Gunung Slamet (3.432 mdpl) adalah gunung tertinggi di Jawa Tengah dan kedua tertinggi di Pulau Jawa setelah Gunung Semeru. Terletak di perbatasan lima kabupaten, gunung berapi strato aktif ini dikelola melalui berbagai jalur pendakian populer yang menantang dengan pesona alam yang masih liar.</p>
+                </div>
+            </div>
+
+            <!-- Gunung 2 -->
+            <div class="card-gunung">
+                <img src="parangtritis.jpg" alt="Parangtritis Beach">
+                <div class="card-info">
+                    <h3>Parangtritis Beach</h3>
+                    <p>Pantai Parangtritis adalah destinasi wisata pantai ikonik di Kabupaten Bantul, Daerah Istimewa Yogyakarta. Terkenal dengan pesona matahari terbenam (sunset) dan legenda Nyi Roro Kidul, pantai ini memiliki bentangan pasir vulkanik hitam yang luas serta ombak Samudra Hindia yang besar.</p>
+                </div>
+            </div>
+
+            <!-- Gunung 3 -->
+            <div class="card-gunung">
+                <img src="wediombo.jpg" alt="Wediombo Beach">
+                <div class="card-info">
+                    <h3>Wediombo Beach</h3>
+                    <p>Pantai Wediombo adalah destinasi wisata bahari di pesisir selatan Gunungkidul, Yogyakarta. Berjarak ~ 80 km dari pusat kota Jogja, pantai ini terkenal dengan hamparan pasir putihnya yang luas (arti harfiah namanya dari bahasa Jawa) serta laguna alami yang terbentuk dari cekungan karang.</p>
+                </div>
+            </div>
+
+        </div>
+        <div style="text-align: center;">
+            <button class="btn btn-secondary" onclick="navigateTo('home')">Kembali ke Utama</button>
+        </div>
+    </div>
+
+    <!-- Menghubungkan ke file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
